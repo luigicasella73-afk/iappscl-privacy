@@ -37,7 +37,7 @@
 <p class="lang-switch"><a href="../">Versione italiana</a></p>
 
 <h1>Privacy policy — AppLock</h1>
-<p class="updated">Last updated: 18 October 2026</p>
+<p class="updated">Last updated: 4 December 2026</p>
 <p>This policy describes how the <strong>AppLock</strong> app (net.iappscl.applock), developed by
 Luigi Casella / IAppsCL ("we"), handles data when you use it.</p>
 
@@ -97,6 +97,8 @@ approval the app loads no ads and still works. Google's policy:
   <tr><td>Accessibility service</td><td>Know which app is opening to show the unlock screen. You enable it in the Android settings and can turn it off at any time</td></tr>
   <tr><td>Biometrics (USE_BIOMETRIC)</td><td>Unlock with your fingerprint the apps for which you chose it; recognition is done by Android</td></tr>
   <tr><td>App visibility (launcher list)</td><td>Show you the installed apps you can lock</td></tr>
+  <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Warn you if the phone turns protection off and suggest locking a newly installed app; they can be turned off in AppLock or Android settings</td></tr>
+  <tr><td>Start after reboot (RECEIVE_BOOT_COMPLETED)</td><td>Restart, after the phone reboots, the periodic check that verifies protection is on</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Only to load AdMob ads</td></tr>
   <tr><td>Advertising ID (AD_ID, ACCESS_ADSERVICES_*)</td><td>Only for AdMob ads</td></tr>
   <tr><td>WAKE_LOCK, FOREGROUND_SERVICE</td><td>Added by the AdMob library for its internal tasks; the app does not use them</td></tr>
