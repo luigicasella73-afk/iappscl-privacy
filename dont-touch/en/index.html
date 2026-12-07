@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Don't Touch!</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+  th { background: #f5f5f7; }
+  a { color: #0066cc; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .updated { color: #999; }
+    th { background: #2c2c2e; }
+    th, td { border-color: #3a3a3c; }
+    a { color: #4da3ff; }
+  }
+</style>
+<link rel="stylesheet" href="../../dashboard.css">
+</head>
+<body>
+
+
+<p class="lang-switch"><a href="../">Versione italiana</a></p>
+
+<h1>Privacy policy — Don't Touch!</h1>
+<p class="updated">Last updated: 7 December 2026</p>
+<p>This policy describes how the <strong>Don't Touch!</strong> app (net.iappscl.donttouch), developed by
+Luigi Casella / IAppsCL ("we"), handles data when you use it.</p>
+
+<h2>What the app does</h2>
+<p>Don't Touch! is an anti-theft alarm for your phone. When you arm it, it uses the phone's sensors
+(accelerometer and proximity sensor) and the charger status to detect if someone moves the phone, pulls it out
+of your pocket or unplugs the cable; when that happens it sounds a siren, which you turn off with your PIN or
+your fingerprint. The alarm only sounds on the phone: the app sends no messages, does not detect or share your
+location and calls no one.</p>
+
+<h2>Data handled and where it stays</h2>
+<p>The app works <strong>only on your device</strong>. It requires no account, we run no server and we
+do not receive or store your data.</p>
+<ul>
+  <li><strong>Sensor and charger data</strong> — read only while the alarm is armed, to tell whether someone
+    touches the phone; never saved or sent.</li>
+  <li><strong>PIN</strong> — never stored in plain text: the app keeps only a cryptographic hash (PBKDF2 with a
+    random salt), from which the PIN cannot be recovered.</li>
+  <li><strong>Fingerprint</strong> — recognition happens entirely inside Android (BiometricPrompt): the app
+    only receives the "recognized or not" result and never sees or stores your fingerprint.</li>
+  <li><strong>Custom sound</strong> — if you record a voice message with the microphone or choose an audio file,
+    the app keeps a copy in its private storage and uses it only as the alarm sound. The recording is
+    <strong>never sent to anyone</strong> and stays on the phone until you replace it, clear the app's data or
+    uninstall it. The microphone is used only while you record, after you tap "Record".</li>
+  <li><strong>Settings</strong> — guard mode, sound, volume, sensitivity, timings, language and the 24-hour
+    expiry of the extra sounds are stored on the device.</li>
+</ul>
+<p>For security this data is <strong>excluded from Android's automatic backup</strong>.</p>
+<p>We do not sell, share or transmit the data listed above to third parties.</p>
+
+<h2>Third-party services</h2>
+<p>The app is free. It includes <strong>Google AdMob</strong>, which operates under its own privacy policy:</p>
+<ul>
+  <li>a <strong>banner</strong> at the bottom of the screens;</li>
+  <li>an <strong>optional video</strong> ("rewarded") which, once watched, lets you use all alarm sounds,
+    including your custom one, for 24 hours.</li>
+</ul>
+<p>AdMob may collect the advertising ID and technical device data to select and measure ads, under
+Google's rules. In the European Union, EEA, United Kingdom and Switzerland you are asked for consent with
+Google's standard form (User Messaging Platform) before any ad is shown; without the form's go-ahead the app
+loads no ads and works all the same. Google's policy:
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>The app offers no in-app purchases.</p>
+
+<h2>Permissions and why</h2>
+<table>
+  <tr><th>Permission</th><th>Reason</th></tr>
+  <tr><td>Microphone (RECORD_AUDIO)</td><td>Only to record the voice message for the custom sound, if you choose it; requested when you tap "Record". The recording stays on the phone</td></tr>
+  <tr><td>Foreground service (FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE)</td><td>Keep the alarm listening with the screen off, with a notification always visible while armed</td></tr>
+  <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Show the notification of the armed or ringing alarm</td></tr>
+  <tr><td>Vibration (VIBRATE)</td><td>Vibrate during the time to turn off the alarm and together with the siren</td></tr>
+  <tr><td>WAKE_LOCK</td><td>Keep the phone from sleeping while the alarm is armed</td></tr>
+  <tr><td>Biometrics (USE_BIOMETRIC, USE_FINGERPRINT)</td><td>Turn off the alarm with your fingerprint, if you enable it; recognition is done by Android</td></tr>
+  <tr><td>Visibility of AppLock and Don't Call!</td><td>Know whether the other IAppsCL security apps are already installed, to suggest them only if missing</td></tr>
+  <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Only to load AdMob ads</td></tr>
+  <tr><td>Advertising ID (AD_ID, ACCESS_ADSERVICES_*)</td><td>Only for AdMob ads</td></tr>
+</table>
+<p>The alarm does not use the network. The siren sounds are generated by the app itself, with no third-party files.</p>
+
+<h2>Limits</h2>
+<p>Don't Touch! is a deterrent: it works as long as the phone stays on and cannot stop whoever takes it from
+switching it off. It does not replace Android's find-my-device features.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 14 and we do not knowingly collect data about them. In Italy 14 is the minimum age to consent to online services on one's own (art. 2-quinquies of the Italian Privacy Code); in other EU countries it can be up to 16: below that age, consent to personalized ads must be given by the holder of parental responsibility.</p>
+
+<h2 id="gdpr">Data controller, legal bases and transfers</h2>
+<p>The <strong>data controller</strong> is Luigi Casella (IAppsCL), independent developer, reachable at <strong>IAppsCL@gmail.com</strong>. No data protection officer (DPO) has been appointed, as it is not required for this kind of processing.</p>
+<ul>
+  <li><strong>Data that stays on the device</strong> (PIN hash, voice recording, settings): we do not receive or process it; you manage it on your phone.</li>
+  <li><strong>Advertising (Google AdMob)</strong>: in the European Union, the European Economic Area, the United Kingdom and Switzerland, personalized ads and the use of the advertising ID are based on your <strong>consent</strong> (art. 6.1.a GDPR and art. 122 of the Italian Privacy Code), collected with Google's form at first launch. For non-personalized ads, measurement and fraud prevention Google may rely on <strong>legitimate interest</strong> (art. 6.1.f GDPR), which you can object to from the same form. Google acts as an independent controller for the data it collects.</li>
+  <li><strong>Emails you send us</strong>: used only to reply to you (art. 6.1.b and 6.1.f GDPR) and kept for as long as needed to handle the request.</li>
+</ul>
+<p><strong>Transfers outside the EU</strong>: Google may also process advertising data in the United States. The transfer is based on the European Commission's adequacy decision on the EU-U.S. Data Privacy Framework, to which Google LLC adheres, and on standard contractual clauses.</p>
+<p><strong>Changing or withdrawing consent</strong>: where the law requires it, the app's Settings include <strong>"Ad consent"</strong>, which reopens Google's form. You can change your choices or withdraw consent at any time, as easily as you gave it. Withdrawal does not make earlier processing unlawful.</p>
+
+<h2>Your rights</h2>
+<p>Since your PIN, voice recording and settings stay on your device, you can delete them at any time by
+clearing the app's data in Android settings or uninstalling it. For advertising identifiers managed by Google,
+you can manage your ad preferences in your Android device settings or at
+<a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p>
+<p>Under articles 15-22 of the GDPR you have the right to request access to your data, rectification, erasure, restriction of processing and portability, and to object to processing based on legitimate interest. To exercise them, write to <strong>IAppsCL@gmail.com</strong>; for data collected by Google you can also contact Google directly. If you believe the processing breaks the law, you can lodge a complaint with the Italian <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) or with the supervisory authority of the country where you live.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy if the app or legal requirements change. The "last updated" date at the top
+reflects the latest version.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy or the app, write to: <strong>IAppsCL@gmail.com</strong></p>
+
+</body>
+</html>
