@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Don't Peek!</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+  th { background: #f5f5f7; }
+  a { color: #0066cc; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .updated { color: #999; }
+    th { background: #2c2c2e; }
+    th, td { border-color: #3a3a3c; }
+    a { color: #4da3ff; }
+  }
+</style>
+<link rel="stylesheet" href="../../dashboard.css">
+</head>
+<body>
+
+
+<p class="lang-switch"><a href="../">Versione italiana</a></p>
+
+<h1>Privacy Policy — Don't Peek!</h1>
+<p class="updated">Last updated: December 8, 2026</p>
+<p>This policy describes how the <strong>Don't Peek!</strong> app (net.iappscl.dontpeek), developed by
+Luigi Casella / IAppsCL ("we"), handles data when you use it.</p>
+
+<h2>What the app does</h2>
+<p>Don't Peek! checks whether your phone has spy apps (stalkerware) or apps with powerful access: it compares the
+installed apps with the public list of known spy apps, looks at which apps use accessibility, device
+administration or notification access, which apps have no icon or don't come from Google Play, and some phone
+settings. It shows a score, a permission map, a guide on what to do with helpline numbers for your country, and
+lets you prepare a help message with your location.</p>
+
+<h2>Data processed and where it stays</h2>
+<p>The check runs <strong>only on your device</strong>. The app needs no account, we run no server and we neither
+receive nor store your data. No check result is ever sent.</p>
+<ul>
+  <li><strong>List of apps and their permissions</strong> — read only on the phone to run the check. The app does
+    not use the permission to see all apps (QUERY_ALL_PACKAGES): it only sees the apps declared in its manifest
+    (known spy apps and apps offering services such as accessibility or keyboards) and those the system shows it.</li>
+  <li><strong>Check results and history</strong> — stored on the device. You can clear the history from the app
+    at any time.</li>
+  <li><strong>Report</strong> — you create it, as text or PDF; it is shared or saved only if you choose, where you
+    choose.</li>
+  <li><strong>Location</strong> (precise and approximate) — used in two cases, only if you grant the permission:
+    <ul>
+      <li>in the "What to do" guide, to find out which country you are in and show the right helpline numbers
+        (only the country is used; without the permission the app uses the mobile network, the SIM or the
+        language);</li>
+      <li>in the <strong>help message</strong>, when you tap "Send help message": the location is read at that moment and put,
+        with a Google Maps link, into an SMS that opens in your messaging app. You send it to the contacts you
+        chose. The app never sends SMS by itself and does not store the location.</li>
+    </ul></li>
+  <li><strong>Help message contacts</strong> — you pick them from your address book with the Android picker (the
+    app has no permission to read all contacts). Name and number of the chosen contacts are stored only on the
+    phone until you remove them.</li>
+  <li><strong>Settings</strong> — language, expiry of the 24-hour extras and apps you marked as "I recognise it"
+    are stored on the device.</li>
+</ul>
+<p>For safety, this data is <strong>excluded from Android's automatic backup</strong>.</p>
+<p>We do not sell, share or transmit the data listed above to third parties.</p>
+
+<h2>Third-party services</h2>
+<p>The app is free. It includes <strong>Google AdMob</strong>, which operates under its own privacy policy:</p>
+<ul>
+  <li>a <strong>banner</strong> on the main screen;</li>
+  <li>an <strong>optional video</strong> ("rewarded") which, once watched, turns on for 24 hours the automatic
+    check every 3 hours and the check history.</li>
+</ul>
+<p>AdMob may collect the advertising ID and technical device data, including approximate location derived from
+the IP address, to select and measure ads, under Google's policies. AdMob does not receive check results, the
+help message location or your contacts. In the European Union, EEA, United Kingdom and Switzerland, before
+showing ads you are asked for consent with Google's standard form (User Messaging Platform); without the form's
+go-ahead the app loads no ads and still works. Google's policy:
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>The app offers no in-app purchases.</p>
+
+<h2>Permissions requested and why</h2>
+<table>
+  <tr><th>Permission</th><th>Reason</th></tr>
+  <tr><td>Precise and approximate location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)</td><td>Choose the helpline numbers of the country you are in and add your location to the help message when you send it; requested only when you open the guide or tap "Send help message". Never in the background, never sent by us</td></tr>
+  <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Alert you, during the 24 hours of automatic checking, if a new app with powerful access appears</td></tr>
+  <tr><td>Background work (WorkManager: WAKE_LOCK, RECEIVE_BOOT_COMPLETED, FOREGROUND_SERVICE)</td><td>Run the automatic check every 3 hours, only when you turned it on with the video</td></tr>
+  <tr><td>Visibility of some apps (&lt;queries&gt; list in the manifest)</td><td>Recognize known spy apps and apps offering sensitive services; know whether the other IAppsCL security apps (AppLock, Don't Call!, Don't Touch!) are installed, to suggest them only if missing</td></tr>
+  <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Only to load AdMob ads; the check does not use the network</td></tr>
+  <tr><td>Advertising ID (AD_ID, ACCESS_ADSERVICES_*)</td><td>Only for AdMob ads</td></tr>
+</table>
+
+<h2>Sources and licenses</h2>
+<ul>
+  <li>List of known spy apps: Echap, "stalkerware-indicators"
+    (<a href="https://github.com/AssoEchap/stalkerware-indicators">github.com/AssoEchap/stalkerware-indicators</a>),
+    Creative Commons Attribution 4.0 license (CC BY 4.0). Copy of December 8, 2026, used without changes to the
+    data (names, packages and signatures only).</li>
+  <li>Safety advice: Coalition Against Stalkerware (<a href="https://stopstalkerware.org">stopstalkerware.org</a>).</li>
+</ul>
+
+<h2>Limits</h2>
+<p>Don't Peek! looks for known signs and risky permissions: it is not an antivirus and cannot see everything. A
+clean result does not guarantee the phone is safe. If you are in danger, contact emergency numbers, support
+services or the police. If someone is monitoring your phone, removing a spy app may alert them: the app's guide
+explains what to consider first.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 14 and we do not knowingly collect data about them. In Italy 14 is the minimum age to consent to online services on one's own (art. 2-quinquies of the Italian Privacy Code); in other EU countries it can be up to 16: below that age, consent to personalized ads must be given by the holder of parental responsibility.</p>
+
+<h2 id="gdpr">Data controller, legal bases and transfers</h2>
+<p>The <strong>data controller</strong> is Luigi Casella (IAppsCL), independent developer, reachable at <strong>IAppsCL@gmail.com</strong>. No data protection officer (DPO) has been appointed, as it is not required for this kind of processing.</p>
+<ul>
+  <li><strong>Data that stays on the device</strong> (results, history, chosen contacts, settings) and location read for the guide or the help message: we do not receive or process it; you manage it on your phone.</li>
+  <li><strong>Advertising (Google AdMob)</strong>: in the European Union, the European Economic Area, the United Kingdom and Switzerland, personalized ads and use of the advertising ID are based on your <strong>consent</strong> (art. 6.1.a GDPR and art. 122 of the Italian Privacy Code), collected with Google's form at first launch. For non-personalized ads, measurement and fraud prevention Google may rely on <strong>legitimate interest</strong> (art. 6.1.f GDPR), which you can object to from the same form. Google acts as an independent controller for the data it collects.</li>
+  <li><strong>Emails you send us</strong>: used only to reply (art. 6.1.b and 6.1.f GDPR) and kept only as long as needed to handle the request.</li>
+</ul>
+<p><strong>Transfers outside the EU</strong>: Google may process advertising data in the United States as well. The transfer relies on the European Commission's adequacy decision on the EU-U.S. Data Privacy Framework, to which Google LLC adheres, and on standard contractual clauses.</p>
+<p><strong>Changing or withdrawing consent</strong>: where required by law, the app's Settings contain an <strong>"Ad privacy choices"</strong> item that reopens Google's form. You can change your choices or withdraw consent at any time, as easily as you gave it. Withdrawal does not affect the lawfulness of processing carried out before.</p>
+
+<h2>Your rights</h2>
+<p>Since history, contacts and settings stay on your device, you can delete them at any time from the app, by
+clearing the app's data in Android settings or by uninstalling it. The location permission can be removed in
+Android settings. For advertising identifiers managed by Google, you can manage ad preferences in your Android
+device settings or at <a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p>
+<p>Under articles 15-22 of the GDPR you have the right to request access to your data, rectification, erasure, restriction of processing and portability, and to object to processing based on legitimate interest. To exercise them, write to <strong>IAppsCL@gmail.com</strong>; for data collected by Google you can also contact Google directly. If you believe the processing breaks the law, you can lodge a complaint with the Italian <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) or with the supervisory authority of the country where you live.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy if the app or legal obligations change. The "last updated" date at the top reflects
+the most recent version.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy or the app, write to: <strong>IAppsCL@gmail.com</strong></p>
+
+</body>
+</html>
