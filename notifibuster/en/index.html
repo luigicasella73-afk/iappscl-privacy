@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — NotifiBuster</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+  th { background: #f5f5f7; }
+  a { color: #0066cc; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .updated { color: #999; }
+    th { background: #2c2c2e; }
+    th, td { border-color: #3a3a3c; }
+    a { color: #4da3ff; }
+  }
+</style>
+<link rel="stylesheet" href="../../dashboard.css">
+</head>
+<body>
+
+
+
+<p class="lang-switch"><a href="../">Versione italiana</a></p>
+
+<h1>Privacy Policy — NotifiBuster</h1>
+<p class="updated">Last updated: December 10, 2026</p>
+<p>This policy describes how the <strong>NotifiBuster</strong> app (net.iappscl.notifibuster), developed by
+Luigi Casella / IAppsCL ("we"), handles data when you use it.</p>
+
+<h2>What the app does</h2>
+<p>NotifiBuster keeps a history of the notifications that reach your phone, so you can read them again even if you
+swiped them away by mistake or the sender deleted or edited a message. If you turn it on, it can also
+<strong>catch</strong> notifications, always or only during the quiet hours you choose: it removes them from the
+notification shade and shows them to you later in a summary, at the hours you prefer.</p>
+
+<h2>Data processed and where it stays</h2>
+<p>Everything happens <strong>only on your device</strong>. The app needs no account, we run no server and we
+neither receive nor store your data. No notification is ever sent to us or to third parties.</p>
+<ul>
+  <li><strong>Notification content</strong> — with notification access, which you grant in Android settings, the
+    app reads notifications as they arrive and stores on the phone the app they come from, the title (for example
+    the sender or group name), the text and the time. Notifications may contain messages from other people: they
+    stay only on your phone and only you can see them. Photos, videos and audio are not saved.</li>
+  <li><strong>Caught notifications</strong> — if you turn catching on, the app dismisses notifications from the
+    shade during the chosen hours and remembers, while the phone stays on, the link to reopen the app that sent
+    them. Calls, alarms, navigation and ongoing notifications are never caught.</li>
+  <li><strong>Retention</strong> — messages are kept for the period you choose in Settings (7, 30 or 90 days, or
+    forever) and can be deleted from the app at any time: one conversation, one app or the whole history.</li>
+  <li><strong>Export</strong> — when you export a conversation, you choose which app to share it with.</li>
+  <li><strong>Settings</strong> — language, quiet hours, apps not to save, apps that always get through, summary
+    hours and the 24-hour extras expiry are stored on the device.</li>
+</ul>
+<p>For safety, this data is <strong>excluded from Android's automatic backup</strong>.</p>
+<p>We do not sell, share or transmit the data listed above to third parties.</p>
+
+<h2>Third-party services</h2>
+<p>The app is free. It includes <strong>Google AdMob</strong>, which operates under its own privacy policy:</p>
+<ul>
+  <li>a <strong>banner</strong> on the main screen;</li>
+  <li>an <strong>optional video</strong> ("rewarded") that, once watched, unlocks search across all messages and
+    conversation export for 24 hours. Reading messages is always free.</li>
+</ul>
+<p>AdMob may collect the advertising ID and technical device data, including approximate location derived from the
+IP address, to select and measure ads, under Google's policies. AdMob <strong>does not receive the content of
+your notifications</strong> or your settings. In the European Union, EEA, United Kingdom and Switzerland, before
+showing ads you are asked for consent with Google's standard form (User Messaging Platform); without the form's
+go-ahead the app loads no ads and still works. Google's policy:
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>The app offers no in-app purchases.</p>
+
+<h2>Permissions used by the app and why</h2>
+<table>
+  <tr><th>Permission</th><th>Reason</th></tr>
+  <tr><td>Notification access (NotificationListener service, BIND_NOTIFICATION_LISTENER_SERVICE)</td><td>Read and store on the phone the notifications that arrive and, if you turn catching on, remove them from the shade during the chosen hours. You grant it in Android settings after the explanation in the app and can remove it at any time</td></tr>
+  <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Show the summary of caught notifications at the hours you chose</td></tr>
+  <tr><td>Start at boot (RECEIVE_BOOT_COMPLETED)</td><td>Reschedule the summary time after the phone restarts</td></tr>
+  <tr><td>Visibility of apps with an icon (&lt;queries&gt; list in the manifest)</td><td>Show app names and icons in conversations and in the "Apps not to save" and "Apps that always get through" lists</td></tr>
+  <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Only to load AdMob ads; notifications never go over the network</td></tr>
+  <tr><td>Advertising ID (AD_ID, ACCESS_ADSERVICES_*)</td><td>Only for AdMob ads</td></tr>
+</table>
+
+<h2>Sources and licenses</h2>
+<ul>
+  <li>Title font: Sora (The Sora Project Authors), SIL Open Font License 1.1.</li>
+</ul>
+
+<h2>Limits</h2>
+<p>NotifiBuster only sees notifications that arrive after you grant access, and only those the phone actually shows
+(not muted chats or chats open at that moment). It does not read chat apps, does not connect to any account and
+cannot recover photos, videos or voice messages.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 14 and we do not knowingly collect data about them. In Italy 14 is the minimum age to consent to online services on one's own (art. 2-quinquies of the Italian Privacy Code); in other EU countries it can be up to 16: below that age, consent to personalized ads must be given by the holder of parental responsibility.</p>
+
+<h2 id="gdpr">Data controller, legal bases and transfers</h2>
+<p>The <strong>data controller</strong> is Luigi Casella (IAppsCL), independent developer, reachable at <strong>IAppsCL@gmail.com</strong>. No data protection officer (DPO) has been appointed, as it is not required for this kind of processing.</p>
+<ul>
+  <li><strong>Data that stays on the device</strong> (saved notifications, settings): we do not receive or process it; you manage it on your phone.</li>
+  <li><strong>Advertising (Google AdMob)</strong>: in the European Union, the European Economic Area, the United Kingdom and Switzerland, personalized ads and use of the advertising ID are based on your <strong>consent</strong> (art. 6.1.a GDPR and art. 122 of the Italian Privacy Code), collected with Google's form at first launch. For non-personalized ads, measurement and fraud prevention Google may rely on <strong>legitimate interest</strong> (art. 6.1.f GDPR), which you can object to from the same form. Google acts as an independent controller for the data it collects.</li>
+  <li><strong>Emails you send us</strong>: used only to reply (art. 6.1.b and 6.1.f GDPR) and kept only as long as needed to handle the request.</li>
+</ul>
+<p><strong>Transfers outside the EU</strong>: Google may process advertising data in the United States as well. The transfer relies on the European Commission's adequacy decision on the EU-U.S. Data Privacy Framework, to which Google LLC adheres, and on standard contractual clauses.</p>
+<p><strong>Changing or withdrawing consent</strong>: where required by law, the app's Settings contain an <strong>"Ad consent"</strong> item that reopens Google's form. You can change your choices or withdraw consent at any time, as easily as you gave it. Withdrawal does not affect the lawfulness of processing carried out before.</p>
+
+<h2>Your rights</h2>
+<p>Since saved notifications and settings stay on your device, you can delete them at any time from the app
+("Clear the whole history"), by clearing the app's data in Android settings or by uninstalling it. Notification
+access can be removed in Android settings. For advertising identifiers managed by Google, you can manage ad
+preferences in your Android device settings or at <a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p>
+<p>Under articles 15-22 of the GDPR you have the right to request access to your data, rectification, erasure, restriction of processing and portability, and to object to processing based on legitimate interest. To exercise them, write to <strong>IAppsCL@gmail.com</strong>; for data collected by Google you can also contact Google directly. If you believe the processing breaks the law, you can lodge a complaint with the Italian <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) or with the supervisory authority of the country where you live.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy if the app or legal obligations change. The "last updated" date at the top reflects
+the most recent version.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy or the app, write to: <strong>IAppsCL@gmail.com</strong></p>
+
+</body>
+</html>
