@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy — Galva</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+  th { background: #f5f5f7; }
+  a { color: #0066cc; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .updated { color: #999; }
+    th { background: #2c2c2e; }
+    th, td { border-color: #3a3a3c; }
+    a { color: #4da3ff; }
+  }
+</style>
+<link rel="stylesheet" href="../dashboard.css">
+</head>
+<body>
+
+<p class="lang-switch"><a href="en/">English version</a></p>
+
+<h1>Informativa sulla privacy — Galva</h1>
+<p class="updated">Ultimo aggiornamento: 26 dicembre 2026</p>
+<p>Questa informativa descrive come l'app <strong>Galva</strong> (net.iappscl.galva), sviluppata da Luigi Casella / IAppsCL ("noi"), tratta i dati quando la utilizzi.</p>
+
+<h2>Cosa fa l'app</h2>
+<p>Galva è un allarme di carica della batteria: suona quando la carica arriva al livello che scegli (per esempio 80%), quando la batteria è scarica o troppo calda. Mostra livello, corrente, tensione e temperatura, registra le ricariche, stima la capacità reale della batteria e dà consigli in base alle tue abitudini di ricarica. Galva non è un dispositivo medico e non riguarda la salute delle persone: la "salute" di cui parla è quella della batteria.</p>
+
+<h2>La Sentinella (servizio in primo piano)</h2>
+<p>Per suonare anche con l'app chiusa, Galva usa un <strong>servizio in primo piano</strong> chiamato Sentinella, che accendi e spegni tu con il tasto ON/OFF nella Cella o dalle Impostazioni. Prima di accenderlo l'app mostra un avviso che spiega come funziona. Mentre è acceso c'è sempre una <strong>notifica fissa</strong> con livello e temperatura.</p>
+<ul>
+  <li>Senza cavo il servizio non controlla nulla a intervalli: aspetta che Android segnali un cambio di livello della batteria.</li>
+  <li>Con il cavo attaccato legge corrente e temperatura ogni 30 secondi, per disegnare la ricarica e stimare la capacità.</li>
+  <li>Dopo un riavvio del telefono la Sentinella si riaccende da sola <strong>solo se l'avevi accesa tu</strong>.</li>
+</ul>
+<p>Il servizio legge soltanto i dati che Android mette a disposizione sulla batteria (livello, stato di carica, alimentazione, temperatura, tensione, corrente, contatore di carica, cicli e stato di salute, se il telefono li fornisce). Non legge altre app, non usa la posizione e non invia nulla.</p>
+
+<h2>Dati trattati e dove restano</h2>
+<p>L'app funziona <strong>esclusivamente sul tuo dispositivo</strong>. Non richiede un account, non gestiamo un server e non riceviamo né conserviamo i tuoi dati.</p>
+<ul>
+  <li><strong>Storico della batteria</strong> — livelli e temperature delle ultime ore, ricariche (inizio, fine, livelli, durata, carica entrata, temperature, alimentazione, stime della capacità) e i campioni delle ricariche più recenti sono salvati in un database nella memoria privata dell'app.</li>
+  <li><strong>Impostazioni</strong> — soglie degli allarmi, volume, vibrazione, orari della notte, capacità di progetto scelta da te, lingua e stato della Sentinella sono salvati sul dispositivo.</li>
+  <li><strong>Esportazione</strong> — se scegli "Esporta lo storico", l'app scrive un file CSV nel posto che scegli tu con la finestra dei file di Android; non riceviamo nulla.</li>
+  <li><strong>Condivisione</strong> — se tocchi "Condividi", l'app passa un breve testo con il link a Google Play all'app che scegli tu.</li>
+</ul>
+<p>Questi dati sono <strong>esclusi dal backup automatico di Android</strong>: restano solo sul telefono, finché non li cancelli (Impostazioni &gt; Cancella tutto lo storico) o disinstalli l'app.</p>
+<p>Non vendiamo, non condividiamo e non trasmettiamo a terzi i dati elencati sopra.</p>
+
+<h2>Servizi di terze parti</h2>
+<p>L'app è gratuita e non offre acquisti in-app: non tratta dati di pagamento. Integra <strong>Google AdMob</strong>, che opera secondo la propria informativa sulla privacy:</p>
+<ul>
+  <li>nessun banner;</li>
+  <li>un annuncio <strong>a schermo intero</strong> ("interstitial") che può comparire quando chiudi il dettaglio di una ricarica, non nei primi due giorni di uso, a distanza di almeno qualche minuto e mai durante un allarme;</li>
+  <li>un <strong>video facoltativo</strong> ("rewarded") da guardare per esportare lo storico; senza consenso agli annunci l'esportazione funziona lo stesso.</li>
+</ul>
+<p>AdMob può raccogliere l'identificativo pubblicitario e dati tecnici del dispositivo per la selezione e la misurazione degli annunci e per prevenire le frodi, secondo le norme di Google. AdMob non riceve i dati della tua batteria né il tuo storico. Nei paesi dell'Unione Europea, SEE, Regno Unito e Svizzera, prima di mostrare annunci ti viene chiesto il consenso con il modulo standard di Google (User Messaging Platform); senza il via del modulo l'app non carica annunci e funziona lo stesso. Informativa Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h2>Permessi richiesti dall'app e perché</h2>
+<table>
+<tr><th>Permesso</th><th>Motivo</th></tr>
+<tr><td>Notifiche (POST_NOTIFICATIONS)</td><td>Mostrare la notifica fissa della Sentinella e gli avvisi degli allarmi. Viene chiesto dopo l'avviso; senza permesso gli allarmi suonano lo stesso, ma senza notifica</td></tr>
+<tr><td>Servizio in primo piano (FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE)</td><td>Tenere attiva la Sentinella, che ascolta gli avvisi di batteria del sistema per far suonare gli allarmi con l'app chiusa. Lo accendi e lo spegni tu</td></tr>
+<tr><td>Avvio del telefono (RECEIVE_BOOT_COMPLETED)</td><td>Riaccendere la Sentinella dopo un riavvio, solo se l'avevi accesa tu</td></tr>
+<tr><td>Vibrazione (VIBRATE)</td><td>Far vibrare il telefono durante gli allarmi, se lo scegli</td></tr>
+<tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Solo per caricare gli annunci AdMob e il modulo del consenso; allarmi e storico funzionano senza rete</td></tr>
+<tr><td>ID pubblicità (AD_ID, ACCESS_ADSERVICES_*)</td><td>Solo per gli annunci AdMob</td></tr>
+<tr><td>WAKE_LOCK</td><td>Aggiunto dalla libreria AdMob per i suoi compiti interni; l'app non lo usa</td></tr>
+</table>
+<p>L'app non usa fotocamera, microfono, posizione, contatti o SMS, non chiede l'accesso all'archivio (il file CSV passa solo dalla finestra dei file di Android), non chiede di essere esclusa dall'ottimizzazione della batteria e non può fermare la ricarica: avvisa soltanto.</p>
+
+<h2>Fonti e licenze</h2>
+<p>Caratteri Rajdhani (Indian Type Foundry) e Chakra Petch (Cadson Demak), con licenza SIL Open Font License 1.1. Icone della rotella, della condivisione e della freccia da Material Icons di Google, licenza Apache 2.0. I suoni degli allarmi sono generati dall'app e la grafica è disegnata nell'app. I consigli si basano su Battery University ("BU-808: How to Prolong Lithium-based Batteries") e sulla documentazione Android di BatteryManager. Le fonti sono citate nell'app, in Impostazioni &gt; Fonti e licenze. Le stime della capacità sono indicative e non sostituiscono la diagnosi del produttore del telefono.</p>
+
+<h2>Minori</h2>
+<p>L'app non è rivolta ai minori di 14 anni e non raccogliamo consapevolmente dati che li riguardano. In Italia 14 anni è l'età minima per dare da soli il consenso ai servizi online (art. 2-quinquies del Codice privacy); in altri paesi dell'UE può arrivare a 16 anni: sotto questa età il consenso agli annunci personalizzati va dato da chi esercita la responsabilità genitoriale.</p>
+
+<h2 id="gdpr">Titolare del trattamento, basi giuridiche e trasferimenti</h2>
+<p><strong>Titolare del trattamento</strong> è Luigi Casella (IAppsCL), sviluppatore indipendente, contattabile all'indirizzo <strong>IAppsCL@gmail.com</strong>. Non è stato nominato un responsabile della protezione dei dati (DPO), perché non è obbligatorio per questo tipo di trattamento.</p>
+<ul>
+  <li><strong>Dati che restano sul dispositivo</strong> (storico della batteria, impostazioni, file esportati): non li riceviamo e non li trattiamo noi; li gestisci tu sul tuo telefono.</li>
+  <li><strong>Pubblicità (Google AdMob)</strong>: nei paesi dell'Unione Europea, dello Spazio Economico Europeo, nel Regno Unito e in Svizzera gli annunci personalizzati e l'uso dell'identificativo pubblicitario si basano sul tuo <strong>consenso</strong> (art. 6.1.a GDPR e art. 122 del Codice privacy), raccolto con il modulo di Google al primo avvio. Per gli annunci non personalizzati, la misurazione e la prevenzione delle frodi Google può basarsi sul <strong>legittimo interesse</strong> (art. 6.1.f GDPR), a cui puoi opporti dallo stesso modulo. Google agisce come titolare autonomo per i dati che raccoglie.</li>
+  <li><strong>Email che ci scrivi</strong>: le usiamo solo per risponderti (art. 6.1.b e 6.1.f GDPR) e le conserviamo per il tempo necessario a gestire la richiesta.</li>
+</ul>
+<p><strong>Trasferimenti fuori dall'UE</strong>: Google può trattare i dati pubblicitari anche negli Stati Uniti. Il trasferimento avviene sulla base della decisione di adeguatezza della Commissione europea sull'EU-U.S. Data Privacy Framework, a cui Google LLC aderisce, e delle clausole contrattuali standard.</p>
+<p><strong>Cambiare o revocare il consenso</strong>: dove la legge lo prevede, nelle Impostazioni dell'app c'è la voce <strong>"Consenso pubblicità"</strong>, che riapre il modulo di Google. Puoi cambiare le scelte o revocare il consenso in qualsiasi momento, con la stessa facilità con cui l'hai dato. La revoca non rende illecito il trattamento fatto prima.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Poiché storico e impostazioni restano sul tuo dispositivo, puoi cancellarli in ogni momento dall'app (Impostazioni &gt; Cancella tutto lo storico), cancellando i dati dell'app dalle impostazioni di Android o disinstallandola. Per gli identificativi pubblicitari gestiti da Google, puoi gestire le preferenze pubblicitarie dalle impostazioni del tuo dispositivo Android o da <a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p>
+<p>Ai sensi degli articoli 15-22 del GDPR hai diritto di chiedere l'accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione del trattamento e la portabilità, e di opporti al trattamento basato sul legittimo interesse. Per esercitarli scrivi a <strong>IAppsCL@gmail.com</strong>; per i dati raccolti da Google puoi rivolgerti anche direttamente a Google. Se ritieni che il trattamento violi la normativa, puoi proporre reclamo al <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) o all'autorità di controllo del paese in cui vivi.</p>
+
+<h2>Modifiche a questa informativa</h2>
+<p>Potremmo aggiornare questa informativa in caso di modifiche all'app o agli obblighi di legge. La data di "ultimo aggiornamento" in cima al documento riflette la versione più recente.</p>
+
+<h2>Contatti</h2>
+<p>Per domande su questa informativa o sull'app, scrivi a: <strong>IAppsCL@gmail.com</strong></p>
+
+</body>
+</html>
