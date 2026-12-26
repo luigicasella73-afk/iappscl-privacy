@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Retina</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+  th { background: #f5f5f7; }
+  a { color: #0066cc; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .updated { color: #999; }
+    th { background: #2c2c2e; }
+    th, td { border-color: #3a3a3c; }
+    a { color: #4da3ff; }
+  }
+</style>
+<link rel="stylesheet" href="../../dashboard.css">
+</head>
+<body>
+
+<p class="lang-switch"><a href="../">Versione italiana</a></p>
+
+<h1>Privacy Policy — Retina</h1>
+<p class="updated">Last updated: December 26, 2026</p>
+<p>This policy describes how the <strong>Retina</strong> app (net.iappscl.retina), developed by Luigi Casella / IAppsCL ("we"), handles data when you use it.</p>
+
+<h2>What the app does</h2>
+<p>Retina is a WiFi network analyzer: it finds the devices on the network the phone is connected to, shows nearby WiFi networks and their channels, measures the signal room by room, measures download and upload speed, ping and the response times of the router and DNS, and shows the network details (addresses, security, frequency). With the Sentinel, if you turn it on, it alerts you when a new device joins your network.</p>
+<p>Use Retina only on your own networks or with permission from whoever runs them.</p>
+
+<h2>Data processed and where it stays</h2>
+<p>The app works <strong>on your device</strong>. It does not require an account, we do not run a server and we do not receive or store your data.</p>
+<ul>
+  <li><strong>Network devices</strong> — to find them the app probes the addresses of the local network (ping and common ports) and listens to the names devices announce themselves (Bonjour/mDNS, UPnP, NetBIOS). Name, type, IP address, open ports, manufacturer (when the device makes it visible), first and last seen dates and the names you give are saved in the app's private storage. This data stays on the phone and never leaves your network.</li>
+  <li><strong>Nearby networks and signal</strong> — names of nearby WiFi networks, channels and signal strength are used only for the charts and the channel advice; room measurements (room name and average signal) are saved on the phone.</li>
+  <li><strong>Speed tests</strong> — the results (date, download and upload speed, ping, jitter, router, DNS) are saved on the phone, the last 10 at most.</li>
+  <li><strong>Settings</strong> — Sentinel, round frequency, language and preferences are saved on the device.</li>
+  <li><strong>Sharing</strong> — if you tap "Share", the app hands a short text with the Google Play link to the app you choose. If you copy an IP address, it goes to the phone's clipboard.</li>
+</ul>
+<p>This data is <strong>excluded from Android's automatic backup</strong>: it stays only on the phone until you delete it (Settings &gt; Forget the known devices, Delete rooms and tests) or uninstall the app.</p>
+<p>We do not sell, share or transmit the data listed above to third parties.</p>
+
+<h2>Speed test (Cloudflare)</h2>
+<p>Only when you start the speed test, the app downloads and uploads <strong>test data with no content</strong> (for the upload, random bytes created on the spot by the phone) to and from Cloudflare's free public measurement endpoints (speed.cloudflare.com). For the ping it briefly opens a connection to the public DNS servers of Cloudflare (1.1.1.1), Google (8.8.8.8) and Quad9 (9.9.9.9), without downloading anything; for the DNS time it looks up test names in the reserved domain example.com.</p>
+<p>Like any website, these services see the <strong>IP address</strong> of your connection and technical data of the request; the app sends nothing else and does not send them the results. Cloudflare acts as an independent controller under its own policy: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>. On mobile data the app warns you first and stops at 160 MB at most.</p>
+
+<h2>Location</h2>
+<p>Android lets apps see nearby WiFi networks only with a specific permission: from Android 13 it is "Nearby devices", which Retina declares as <strong>never used for location</strong>; up to Android 12 it is the location permission, and the system also requires the phone's location to be on. From Android 13 the name of the connected network is hidden from apps without the location permission: Retina asks for it only if you want to see the name, and it is optional.</p>
+<p>Retina <strong>does not read, compute or store your location</strong>, does not use GPS and never uses it in the background: the permissions only serve to get the list of networks and the network name from Android.</p>
+
+<h2>Third-party services</h2>
+<p>The app is free and offers no in-app purchases: it does not process payment data. It includes <strong>Google AdMob</strong>, which operates under its own privacy policy:</p>
+<ul>
+  <li>no banners;</li>
+  <li>a <strong>full-screen</strong> ad ("interstitial") that may appear when you go back to the home screen from a section, not in the first two days of use and at most one every 3 minutes;</li>
+  <li>an <strong>optional video</strong> ("rewarded") to watch to unlock the deep network scan for 24 hours.</li>
+</ul>
+<p>AdMob may collect the advertising ID and technical device data to select and measure ads and to prevent fraud, according to Google's policies. AdMob does not receive your device list, nearby networks or test results. In the European Union, EEA, United Kingdom and Switzerland, you are asked for consent with Google's standard form (User Messaging Platform) before any ad is shown; without the form's go-ahead the app loads no ads and still works. Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h2>Permissions and why</h2>
+<table>
+<tr><th>Permission</th><th>Reason</th></tr>
+<tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Probe the devices of the local network, run the speed test when you start it, load AdMob ads and the consent form</td></tr>
+<tr><td>WiFi state (ACCESS_WIFI_STATE, CHANGE_WIFI_STATE)</td><td>Read the details of the connected network (signal, frequency, link speed) and start the scan of nearby networks when you ask</td></tr>
+<tr><td>Multicast (CHANGE_WIFI_MULTICAST_STATE)</td><td>Listen to the names devices announce on the local network (Bonjour/mDNS)</td></tr>
+<tr><td>Nearby devices (NEARBY_WIFI_DEVICES), from Android 13</td><td>See nearby WiFi networks for the channels; declared "never used for location"</td></tr>
+<tr><td>Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)</td><td>Up to Android 12: required by the system to see nearby networks. From Android 13: optional, only to read the name of the connected network. Never your actual location, never in the background</td></tr>
+<tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Alert you, if you turn on the Sentinel, when a new device joins</td></tr>
+<tr><td>Vibration (VIBRATE)</td><td>Vibrate while measuring the signal, if you choose so</td></tr>
+<tr><td>Advertising ID (AD_ID, ACCESS_ADSERVICES_*)</td><td>Only for AdMob ads</td></tr>
+<tr><td>WAKE_LOCK, FOREGROUND_SERVICE</td><td>Added by Google libraries (AdMob, WorkManager) for their internal tasks; the Sentinel runs its rounds with WorkManager, only on WiFi and when the battery is not low</td></tr>
+</table>
+<p>The app does not use the camera, microphone, contacts, SMS or storage, does not read other apps and does not ask to be excluded from battery optimization. Since Android 10 apps cannot read the MAC addresses of other devices: Retina shows the manufacturer only when the device itself makes it visible.</p>
+
+<h2>Sources and licenses</h2>
+<p>Manufacturer list from the public IEEE MA-L registry (standards-oui.ieee.org), included in the app. Chakra Petch font (Cadson Demak), SIL Open Font License 1.1. Icons from Google's Material Symbols and Material Icons, Apache License 2.0. The graphics (radar, gauges, grid, icon) are drawn by the app. Speed test with Cloudflare's public measurement endpoints described on developers.cloudflare.com. Sources are listed in the app, in Settings &gt; Sources and licenses.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 14 and we do not knowingly collect data about them. In Italy 14 is the minimum age to consent to online services on one's own (art. 2-quinquies of the Privacy Code); in other EU countries it can be up to 16: below that age, consent to personalized ads must be given by the holder of parental responsibility.</p>
+
+<h2 id="gdpr">Data controller, legal bases and transfers</h2>
+<p>The <strong>data controller</strong> is Luigi Casella (IAppsCL), independent developer, reachable at <strong>IAppsCL@gmail.com</strong>. No data protection officer (DPO) has been appointed, as it is not required for this kind of processing.</p>
+<ul>
+  <li><strong>Data that stays on the device</strong> (network devices, measurements, tests, settings): we do not receive or process it; you manage it on your phone.</li>
+  <li><strong>Speed test</strong>: you start it; Cloudflare processes the IP address to provide the service, as an independent controller.</li>
+  <li><strong>Advertising (Google AdMob)</strong>: in the European Union, the European Economic Area, the United Kingdom and Switzerland, personalized ads and the use of the advertising ID are based on your <strong>consent</strong> (art. 6.1.a GDPR and art. 122 of the Italian Privacy Code), collected with Google's form at first launch. For non-personalized ads, measurement and fraud prevention Google may rely on <strong>legitimate interest</strong> (art. 6.1.f GDPR), which you can object to from the same form. Google acts as an independent controller for the data it collects.</li>
+  <li><strong>Emails you send us</strong>: we use them only to reply (art. 6.1.b and 6.1.f GDPR) and keep them as long as needed to handle the request.</li>
+</ul>
+<p><strong>Transfers outside the EU</strong>: Google and Cloudflare may also process data in the United States. The transfer relies on the European Commission's adequacy decision on the EU-U.S. Data Privacy Framework, to which Google LLC and Cloudflare, Inc. adhere, and on standard contractual clauses.</p>
+<p><strong>Changing or withdrawing consent</strong>: where the law requires it, the app's Settings include an <strong>"Ad consent"</strong> entry that reopens Google's form. You can change your choices or withdraw consent at any time, as easily as you gave it. Withdrawal does not make earlier processing unlawful.</p>
+
+<h2>Your rights</h2>
+<p>Since the data stays on your device, you can delete it at any time from the app (Settings &gt; Forget the known devices, Delete rooms and tests), by clearing the app's data in Android settings or by uninstalling it. For advertising identifiers managed by Google, you can manage ad preferences from your Android device settings or at <a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p>
+<p>Under articles 15-22 of the GDPR you have the right to request access to your data, rectification, erasure, restriction of processing and portability, and to object to processing based on legitimate interest. To exercise them write to <strong>IAppsCL@gmail.com</strong>; for data collected by Google or Cloudflare you can also contact them directly. If you believe the processing breaks the law, you can lodge a complaint with the Italian <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) or with the supervisory authority of the country where you live.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy if the app or legal obligations change. The "last updated" date at the top reflects the latest version.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy or the app, write to: <strong>IAppsCL@gmail.com</strong></p>
+
+</body>
+</html>

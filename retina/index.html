@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy — Retina</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+  th { background: #f5f5f7; }
+  a { color: #0066cc; }
+  .lang-switch { font-size: 0.9rem; margin-bottom: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    .updated { color: #999; }
+    th { background: #2c2c2e; }
+    th, td { border-color: #3a3a3c; }
+    a { color: #4da3ff; }
+  }
+</style>
+<link rel="stylesheet" href="../dashboard.css">
+</head>
+<body>
+
+<p class="lang-switch"><a href="en/">English version</a></p>
+
+<h1>Informativa sulla privacy — Retina</h1>
+<p class="updated">Ultimo aggiornamento: 26 dicembre 2026</p>
+<p>Questa informativa descrive come l'app <strong>Retina</strong> (net.iappscl.retina), sviluppata da Luigi Casella / IAppsCL ("noi"), tratta i dati quando la utilizzi.</p>
+
+<h2>Cosa fa l'app</h2>
+<p>Retina è un analizzatore della rete WiFi: trova i dispositivi collegati alla rete a cui è collegato il telefono, mostra le reti WiFi vicine e i loro canali, misura il segnale stanza per stanza, misura la velocità di download e upload, il ping e i tempi di risposta di router e DNS, e mostra i dati della rete (indirizzi, sicurezza, frequenza). Con la Sentinella, se la accendi tu, avvisa quando un dispositivo nuovo entra nella tua rete.</p>
+<p>Usa Retina solo sulle tue reti o con il permesso di chi le gestisce.</p>
+
+<h2>Dati trattati e dove restano</h2>
+<p>L'app funziona <strong>sul tuo dispositivo</strong>. Non richiede un account, non gestiamo un server e non riceviamo né conserviamo i tuoi dati.</p>
+<ul>
+  <li><strong>Dispositivi della rete</strong> — per trovarli l'app interroga gli indirizzi della rete locale (ping e porte comuni) e ascolta i nomi che i dispositivi annunciano da soli (Bonjour/mDNS, UPnP, NetBIOS). Nome, tipo, indirizzo IP, porte aperte, produttore (quando il dispositivo lo rende visibile), date di prima e ultima visita e i nomi che dai tu sono salvati nella memoria privata dell'app. Questi dati restano sul telefono e non escono dalla tua rete.</li>
+  <li><strong>Reti vicine e segnale</strong> — nomi delle reti WiFi vicine, canali e potenza del segnale servono solo per i grafici e i consigli sul canale; le misure delle stanze (nome della stanza e segnale medio) sono salvate sul telefono.</li>
+  <li><strong>Prove di velocità</strong> — i risultati (data, velocità di download e upload, ping, jitter, router, DNS) sono salvati sul telefono, al massimo gli ultimi 10.</li>
+  <li><strong>Impostazioni</strong> — Sentinella, frequenza dei giri, lingua e preferenze sono salvate sul dispositivo.</li>
+  <li><strong>Condivisione</strong> — se tocchi "Condividi", l'app passa un breve testo con il link a Google Play all'app che scegli tu. Se copi un indirizzo IP, va negli appunti del telefono.</li>
+</ul>
+<p>Questi dati sono <strong>esclusi dal backup automatico di Android</strong>: restano solo sul telefono, finché non li cancelli (Impostazioni &gt; Dimentica i dispositivi conosciuti, Cancella stanze e prove) o disinstalli l'app.</p>
+<p>Non vendiamo, non condividiamo e non trasmettiamo a terzi i dati elencati sopra.</p>
+
+<h2>Prova di velocità (Cloudflare)</h2>
+<p>Solo quando avvii tu la prova di velocità, l'app scarica e invia <strong>dati di prova senza contenuto</strong> (nell'invio, byte casuali creati sul momento dal telefono) verso i punti di misura pubblici e gratuiti di <strong>Cloudflare</strong> (speed.cloudflare.com). Per il ping apre per un istante una connessione con i server DNS pubblici di Cloudflare (1.1.1.1), Google (8.8.8.8) e Quad9 (9.9.9.9), senza scaricare nulla; per il tempo dei DNS chiede l'indirizzo di nomi di prova del dominio riservato example.com.</p>
+<p>Come qualsiasi sito, questi servizi vedono l'<strong>indirizzo IP</strong> della tua connessione e dati tecnici della richiesta; l'app non invia nient'altro e non manda loro i risultati. Cloudflare agisce come titolare autonomo secondo la propria informativa: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>. Con i dati mobili l'app ti avvisa prima e si ferma al massimo a 160 MB.</p>
+
+<h2>Posizione</h2>
+<p>Android permette di vedere le reti WiFi vicine solo con un permesso specifico: da Android 13 è "Dispositivi nelle vicinanze", che Retina dichiara <strong>mai usato per la posizione</strong>; fino ad Android 12 è il permesso di posizione, e il sistema chiede anche che la posizione del telefono sia accesa. Da Android 13 il nome della rete collegata è nascosto alle app senza il permesso di posizione: Retina lo chiede solo se vuoi vedere il nome, ed è facoltativo.</p>
+<p>Retina <strong>non legge, non calcola e non salva la tua posizione</strong>, non usa il GPS e non la usa mai in background: i permessi servono solo a ottenere da Android l'elenco delle reti e il nome della rete.</p>
+
+<h2>Servizi di terze parti</h2>
+<p>L'app è gratuita e non offre acquisti in-app: non tratta dati di pagamento. Integra <strong>Google AdMob</strong>, che opera secondo la propria informativa sulla privacy:</p>
+<ul>
+  <li>nessun banner;</li>
+  <li>un annuncio <strong>a schermo intero</strong> ("interstitial") che può comparire quando torni alla schermata principale da una sezione, non nei primi due giorni di uso e al massimo uno ogni 3 minuti;</li>
+  <li>un <strong>video facoltativo</strong> ("rewarded") da guardare per aprire per 24 ore la scansione profonda della rete.</li>
+</ul>
+<p>AdMob può raccogliere l'identificativo pubblicitario e dati tecnici del dispositivo per la selezione e la misurazione degli annunci e per prevenire le frodi, secondo le norme di Google. AdMob non riceve l'elenco dei tuoi dispositivi, le reti vicine né i risultati delle prove. Nei paesi dell'Unione Europea, SEE, Regno Unito e Svizzera, prima di mostrare annunci ti viene chiesto il consenso con il modulo standard di Google (User Messaging Platform); senza il via del modulo l'app non carica annunci e funziona lo stesso. Informativa Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h2>Permessi richiesti dall'app e perché</h2>
+<table>
+<tr><th>Permesso</th><th>Motivo</th></tr>
+<tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Interrogare i dispositivi della rete locale, fare la prova di velocità quando la avvii tu, caricare gli annunci AdMob e il modulo del consenso</td></tr>
+<tr><td>Stato del WiFi (ACCESS_WIFI_STATE, CHANGE_WIFI_STATE)</td><td>Leggere i dati della rete collegata (segnale, frequenza, velocità del collegamento) e avviare la ricerca delle reti vicine quando la chiedi</td></tr>
+<tr><td>Multicast (CHANGE_WIFI_MULTICAST_STATE)</td><td>Ascoltare i nomi che i dispositivi annunciano nella rete locale (Bonjour/mDNS)</td></tr>
+<tr><td>Dispositivi nelle vicinanze (NEARBY_WIFI_DEVICES), da Android 13</td><td>Vedere le reti WiFi vicine per i canali; dichiarato "mai usato per la posizione"</td></tr>
+<tr><td>Posizione (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)</td><td>Fino ad Android 12: richiesto dal sistema per vedere le reti vicine. Da Android 13: facoltativo, solo per leggere il nome della rete collegata. Mai la posizione vera, mai in background</td></tr>
+<tr><td>Notifiche (POST_NOTIFICATIONS)</td><td>Avvisarti, se accendi la Sentinella, quando entra un dispositivo nuovo</td></tr>
+<tr><td>Vibrazione (VIBRATE)</td><td>Vibrare durante la misura del segnale, se lo scegli</td></tr>
+<tr><td>ID pubblicità (AD_ID, ACCESS_ADSERVICES_*)</td><td>Solo per gli annunci AdMob</td></tr>
+<tr><td>WAKE_LOCK, FOREGROUND_SERVICE</td><td>Aggiunti dalle librerie di Google (AdMob, WorkManager) per i loro compiti interni; la Sentinella fa i suoi giri con WorkManager, solo in WiFi e con batteria non scarica</td></tr>
+</table>
+<p>L'app non usa fotocamera, microfono, contatti, SMS o archivio, non legge le altre app e non chiede di essere esclusa dall'ottimizzazione della batteria. Da Android 10 le app non possono leggere gli indirizzi MAC degli altri dispositivi: Retina mostra il produttore solo quando è il dispositivo stesso a renderlo visibile.</p>
+
+<h2>Fonti e licenze</h2>
+<p>Elenco dei produttori dal registro pubblico IEEE MA-L (standards-oui.ieee.org), incluso nell'app. Carattere Chakra Petch (Cadson Demak), licenza SIL Open Font License 1.1. Icone da Material Symbols e Material Icons di Google, licenza Apache 2.0. La grafica (radar, quadranti, griglia, icona) è disegnata nell'app. Prova di velocità con i punti di misura pubblici di Cloudflare descritti su developers.cloudflare.com. Le fonti sono citate nell'app, in Impostazioni &gt; Fonti e licenze.</p>
+
+<h2>Minori</h2>
+<p>L'app non è rivolta ai minori di 14 anni e non raccogliamo consapevolmente dati che li riguardano. In Italia 14 anni è l'età minima per dare da soli il consenso ai servizi online (art. 2-quinquies del Codice privacy); in altri paesi dell'UE può arrivare a 16 anni: sotto questa età il consenso agli annunci personalizzati va dato da chi esercita la responsabilità genitoriale.</p>
+
+<h2 id="gdpr">Titolare del trattamento, basi giuridiche e trasferimenti</h2>
+<p><strong>Titolare del trattamento</strong> è Luigi Casella (IAppsCL), sviluppatore indipendente, contattabile all'indirizzo <strong>IAppsCL@gmail.com</strong>. Non è stato nominato un responsabile della protezione dei dati (DPO), perché non è obbligatorio per questo tipo di trattamento.</p>
+<ul>
+  <li><strong>Dati che restano sul dispositivo</strong> (dispositivi della rete, misure, prove, impostazioni): non li riceviamo e non li trattiamo noi; li gestisci tu sul tuo telefono.</li>
+  <li><strong>Prova di velocità</strong>: la avvii tu; Cloudflare tratta l'indirizzo IP per fornire il servizio, come titolare autonomo.</li>
+  <li><strong>Pubblicità (Google AdMob)</strong>: nei paesi dell'Unione Europea, dello Spazio Economico Europeo, nel Regno Unito e in Svizzera gli annunci personalizzati e l'uso dell'identificativo pubblicitario si basano sul tuo <strong>consenso</strong> (art. 6.1.a GDPR e art. 122 del Codice privacy), raccolto con il modulo di Google al primo avvio. Per gli annunci non personalizzati, la misurazione e la prevenzione delle frodi Google può basarsi sul <strong>legittimo interesse</strong> (art. 6.1.f GDPR), a cui puoi opporti dallo stesso modulo. Google agisce come titolare autonomo per i dati che raccoglie.</li>
+  <li><strong>Email che ci scrivi</strong>: le usiamo solo per risponderti (art. 6.1.b e 6.1.f GDPR) e le conserviamo per il tempo necessario a gestire la richiesta.</li>
+</ul>
+<p><strong>Trasferimenti fuori dall'UE</strong>: Google e Cloudflare possono trattare dati anche negli Stati Uniti. Il trasferimento avviene sulla base della decisione di adeguatezza della Commissione europea sull'EU-U.S. Data Privacy Framework, a cui Google LLC e Cloudflare, Inc. aderiscono, e delle clausole contrattuali standard.</p>
+<p><strong>Cambiare o revocare il consenso</strong>: dove la legge lo prevede, nelle Impostazioni dell'app c'è la voce <strong>"Consenso pubblicità"</strong>, che riapre il modulo di Google. Puoi cambiare le scelte o revocare il consenso in qualsiasi momento, con la stessa facilità con cui l'hai dato. La revoca non rende illecito il trattamento fatto prima.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Poiché i dati restano sul tuo dispositivo, puoi cancellarli in ogni momento dall'app (Impostazioni &gt; Dimentica i dispositivi conosciuti, Cancella stanze e prove), cancellando i dati dell'app dalle impostazioni di Android o disinstallandola. Per gli identificativi pubblicitari gestiti da Google, puoi gestire le preferenze pubblicitarie dalle impostazioni del tuo dispositivo Android o da <a href="https://adssettings.google.com">https://adssettings.google.com</a>.</p>
+<p>Ai sensi degli articoli 15-22 del GDPR hai diritto di chiedere l'accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione del trattamento e la portabilità, e di opporti al trattamento basato sul legittimo interesse. Per esercitarli scrivi a <strong>IAppsCL@gmail.com</strong>; per i dati raccolti da Google o Cloudflare puoi rivolgerti anche direttamente a loro. Se ritieni che il trattamento violi la normativa, puoi proporre reclamo al <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) o all'autorità di controllo del paese in cui vivi.</p>
+
+<h2>Modifiche a questa informativa</h2>
+<p>Potremmo aggiornare questa informativa in caso di modifiche all'app o agli obblighi di legge. La data di "ultimo aggiornamento" in cima al documento riflette la versione più recente.</p>
+
+<h2>Contatti</h2>
+<p>Per domande su questa informativa o sull'app, scrivi a: <strong>IAppsCL@gmail.com</strong></p>
+
+</body>
+</html>
